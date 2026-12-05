@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic Quiz App</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">Q</span>
+        <div>
+          <p class="brand-eyebrow">Interactive Knowledge Check</p>
+          <p class="brand-name">Topic Quiz Studio</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- 1. Topic Selection View -->
+      <section id="home-view" class="view" aria-labelledby="home-heading">
+        <div class="section-intro">
+          <h1 id="home-heading">Select a Quiz Subject</h1>
+          <p class="section-subtitle">Choose one of the four topics below to begin a 20-question multiple-choice quiz.</p>
+        </div>
+
+        <div class="topics-grid">
+          <article class="topic-card" data-topic="dsa" tabindex="0">
+            <div class="topic-card-body">
+              <span class="topic-tag">CS Fundamentals</span>
+              <h2 class="topic-title">Data Structures and Algorithms</h2>
+              <p class="topic-desc">Arrays, stacks, queues, trees, graphs, sorting, and time complexity.</p>
+            </div>
+            <div class="topic-card-footer">
+              <span class="topic-meta">20 Questions</span>
+              <button type="button" class="btn btn-primary start-btn" data-topic="dsa">Start Quiz</button>
+            </div>
+          </article>
+
+          <article class="topic-card" data-topic="python" tabindex="0">
+            <div class="topic-card-body">
+              <span class="topic-tag">Programming</span>
+              <h2 class="topic-title">Python</h2>
+              <p class="topic-desc">Core syntax, built-in data types, functions, generators, and standard library.</p>
+            </div>
+            <div class="topic-card-footer">
+              <span class="topic-meta">20 Questions</span>
+              <button type="button" class="btn btn-primary start-btn" data-topic="python">Start Quiz</button>
+            </div>
+          </article>
+
+          <article class="topic-card" data-topic="ml" tabindex="0">
+            <div class="topic-card-body">
+              <span class="topic-tag">AI &amp; Data Science</span>
+              <h2 class="topic-title">Machine Learning</h2>
+              <p class="topic-desc">Supervised and unsupervised learning, evaluation metrics, and optimization.</p>
+            </div>
+            <div class="topic-card-footer">
+              <span class="topic-meta">20 Questions</span>
+              <button type="button" class="btn btn-primary start-btn" data-topic="ml">Start Quiz</button>
+            </div>
+          </article>
+
+          <article class="topic-card" data-topic="history" tabindex="0">
+            <div class="topic-card-body">
+              <span class="topic-tag">General Knowledge</span>
+              <h2 class="topic-title">Indian History</h2>
+              <p class="topic-desc">Ancient civilizations, empires, cultural milestones, and the freedom movement.</p>
+            </div>
+            <div class="topic-card-footer">
+              <span class="topic-meta">20 Questions</span>
+              <button type="button" class="btn btn-primary start-btn" data-topic="history">Start Quiz</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. Quiz View (Hidden by default) -->
+      <section id="quiz-view" class="view hidden" aria-labelledby="quiz-subject-title">
+        <div class="quiz-card">
+          <div class="quiz-header">
+            <h1 id="quiz-subject-title" class="quiz-subject-title">Subject Title</h1>
+            <span id="question-counter" class="question-counter">Question 1 of 20</span>
+          </div>
+
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Quiz progress"
+            aria-valuemin="1"
+            aria-valuemax="20"
+            aria-valuenow="1"
+          >
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+
+          <div class="question-block">
+            <h2 id="question-text" class="question-text">Loading question...</h2>
+          </div>
+
+          <div id="options-container" class="options-container" role="radiogroup" aria-labelledby="question-text">
+            <!-- 4 clickable option buttons rendered dynamically by script.js -->
+          </div>
+
+          <div class="quiz-actions">
+            <button type="button" id="prev-btn" class="btn btn-secondary">Previous</button>
+            <button type="button" id="next-btn" class="btn btn-primary">Next</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Result View (Hidden by default) -->
+      <section id="result-view" class="view hidden" aria-labelledby="result-heading">
+        <div class="score-banner">
+          <div class="score-banner-main">
+            <p class="score-eyebrow">Quiz Complete</p>
+            <h1 id="result-heading" class="result-heading">Your Results</h1>
+            <p id="result-subject-label" class="result-subject-label"></p>
+          </div>
+
+          <div class="score-stats">
+            <div class="stat-box stat-total">
+              <span class="stat-label">Total Score</span>
+              <strong id="score-value" class="stat-value">0 / 20</strong>
+            </div>
+            <div class="stat-box stat-percent">
+              <span class="stat-label">Percentage</span>
+              <strong id="score-percentage" class="stat-value">0%</strong>
+            </div>
+            <div class="stat-box stat-correct">
+              <span class="stat-label">Correct</span>
+              <strong id="correct-count" class="stat-value">0</strong>
+            </div>
+            <div class="stat-box stat-incorrect">
+              <span class="stat-label">Incorrect</span>
+              <strong id="incorrect-count" class="stat-value">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-section">
+          <div class="review-header">
+            <h2 class="review-title">Answer Review</h2>
+            <button type="button" id="home-btn" class="btn btn-primary">Choose Another Subject</button>
+          </div>
+
+          <div id="review-list" class="review-list">
+            <!-- 20 question review items rendered dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
