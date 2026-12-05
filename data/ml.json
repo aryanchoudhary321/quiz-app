@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which category of machine learning trains models using labeled input-output pairs?",
+    "options": [
+      "Unsupervised Learning",
+      "Supervised Learning",
+      "Reinforcement Learning",
+      "Dimensionality Reduction"
+    ],
+    "answer": "Supervised Learning",
+    "explanation": "Supervised learning relies on training examples paired with known ground-truth labels to learn a mapping function."
+  },
+  {
+    "id": 2,
+    "question": "Which algorithm is commonly used to partition unlabeled data into k clusters?",
+    "options": [
+      "Linear Regression",
+      "K-Means",
+      "Logistic Regression",
+      "Naive Bayes"
+    ],
+    "answer": "K-Means",
+    "explanation": "K-Means iteratively assigns data points to the nearest of k centroids and updates centroids until convergence."
+  },
+  {
+    "id": 3,
+    "question": "What does overfitting mean in machine learning?",
+    "options": [
+      "The model is too simple to capture patterns in the data",
+      "The model memorizes noise in training data and generalizes poorly to unseen data",
+      "The dataset has too few features for training",
+      "The training process stops before the loss converges"
+    ],
+    "answer": "The model memorizes noise in training data and generalizes poorly to unseen data",
+    "explanation": "Overfitting happens when a model fits training quirks and noise closely, hurting its accuracy on new test samples."
+  },
+  {
+    "id": 4,
+    "question": "Which metric is used to evaluate classification models rather than regression models?",
+    "options": [
+      "Mean Absolute Error",
+      "Root Mean Squared Error",
+      "F1 Score",
+      "R-squared"
+    ],
+    "answer": "F1 Score",
+    "explanation": "The F1 score is the harmonic mean of precision and recall, designed specifically for discrete class predictions."
+  },
+  {
+    "id": 5,
+    "question": "Which optimization algorithm iteratively updates model parameters in the opposite direction of the loss gradient?",
+    "options": [
+      "Principal Component Analysis",
+      "Gradient Descent",
+      "Hierarchical Clustering",
+      "Bagging"
+    ],
+    "answer": "Gradient Descent",
+    "explanation": "Gradient Descent takes steps proportional to the negative gradient of the loss function to reach a minimum."
+  },
+  {
+    "id": 6,
+    "question": "What does a confusion matrix summarize for a binary classifier?",
+    "options": [
+      "Feature correlations across columns",
+      "True positives, false positives, true negatives, and false negatives",
+      "Learning rates across epochs",
+      "Variance explained by principal components"
+    ],
+    "answer": "True positives, false positives, true negatives, and false negatives",
+    "explanation": "A confusion matrix cross-tabulates predicted class labels against actual labels to show every outcome count."
+  },
+  {
+    "id": 7,
+    "question": "Which technique divides the dataset into k equal parts to evaluate model performance across multiple splits?",
+    "options": [
+      "One-Hot Encoding",
+      "K-Fold Cross-Validation",
+      "Feature Scaling",
+      "Grid Search"
+    ],
+    "answer": "K-Fold Cross-Validation",
+    "explanation": "K-Fold Cross-Validation trains on k-1 folds and validates on the remaining fold k times to reduce evaluation variance."
+  },
+  {
+    "id": 8,
+    "question": "Which type of supervised learning task predicts a continuous numerical value?",
+    "options": [
+      "Classification",
+      "Clustering",
+      "Regression",
+      "Association Rule Mining"
+    ],
+    "answer": "Regression",
+    "explanation": "Regression models estimate continuous target quantities such as house prices or temperatures rather than discrete categories."
+  },
+  {
+    "id": 9,
+    "question": "What is the main purpose of L2 (Ridge) regularization?",
+    "options": [
+      "To increase the number of features",
+      "To penalize large weights and reduce overfitting",
+      "To convert categorical variables into numbers",
+      "To replace missing values in a dataset"
+    ],
+    "answer": "To penalize large weights and reduce overfitting",
+    "explanation": "L2 regularization adds the squared magnitude of weights to the loss function, encouraging smaller, smoother coefficients."
+  },
+  {
+    "id": 10,
+    "question": "Which activation function maps any real-valued input to a value strictly between 0 and 1?",
+    "options": [
+      "ReLU",
+      "Sigmoid",
+      "Tanh",
+      "Linear"
+    ],
+    "answer": "Sigmoid",
+    "explanation": "The logistic sigmoid function follows an S-shaped curve bounded between 0 and 1, making it useful for probabilities."
+  },
+  {
+    "id": 11,
+    "question": "What is the primary goal of Principal Component Analysis (PCA)?",
+    "options": [
+      "To classify images using convolutional filters",
+      "To reduce dimensionality while preserving maximum variance",
+      "To balance imbalanced class distributions",
+      "To compute decision tree split thresholds"
+    ],
+    "answer": "To reduce dimensionality while preserving maximum variance",
+    "explanation": "PCA projects high-dimensional features onto orthogonal principal components ordered by the variance they retain."
+  },
+  {
+    "id": 12,
+    "question": "Which ensemble algorithm builds many decision trees on bootstrapped samples and aggregates their predictions?",
+    "options": [
+      "Random Forest",
+      "Support Vector Machine",
+      "K-Nearest Neighbors",
+      "Linear Discriminant Analysis"
+    ],
+    "answer": "Random Forest",
+    "explanation": "Random Forest combines bagging and random feature subsets across multiple decision trees to improve accuracy and stability."
+  },
+  {
+    "id": 13,
+    "question": "What does the bias-variance tradeoff refer to?",
+    "options": [
+      "Choosing between CPU and GPU hardware",
+      "Balancing underfitting (high bias) against overfitting (high variance)",
+      "Trading dataset size for faster disk I/O",
+      "Comparing unsupervised and reinforcement learning"
+    ],
+    "answer": "Balancing underfitting (high bias) against overfitting (high variance)",
+    "explanation": "Increasing model complexity generally reduces bias from overly simple assumptions while increasing variance across training sets."
+  },
+  {
+    "id": 14,
+    "question": "In the k-Nearest Neighbors (k-NN) algorithm, what happens if k is set very small (such as k = 1)?",
+    "options": [
+      "The decision boundary becomes overly smooth and underfits",
+      "The model becomes sensitive to noise and prone to overfitting",
+      "The model ignores distance calculations completely",
+      "Training time grows exponentially"
+    ],
+    "answer": "The model becomes sensitive to noise and prone to overfitting",
+    "explanation": "When k is 1, each prediction relies solely on the single closest training point, making it vulnerable to noisy outliers."
+  },
+  {
+    "id": 15,
+    "question": "Which regression metric computes the average of the squared differences between predicted and actual values?",
+    "options": [
+      "Mean Squared Error (MSE)",
+      "Accuracy",
+      "Log Loss",
+      "Precision"
+    ],
+    "answer": "Mean Squared Error (MSE)",
+    "explanation": "MSE squares each prediction error before averaging, giving larger penalties to bigger errors."
+  },
+  {
+    "id": 16,
+    "question": "What does the learning rate hyperparameter control during model training?",
+    "options": [
+      "The number of layers in a neural network",
+      "The step size taken during weight updates",
+      "The percentage of data used for testing",
+      "The maximum depth of a decision tree"
+    ],
+    "answer": "The step size taken during weight updates",
+    "explanation": "The learning rate scales the gradient at each optimization step, controlling how quickly or steadily weights change."
+  },
+  {
+    "id": 17,
+    "question": "Which machine learning paradigm trains an agent to make sequential decisions using rewards and penalties?",
+    "options": [
+      "Supervised Learning",
+      "Reinforcement Learning",
+      "Clustering",
+      "Self-Organizing Maps"
+    ],
+    "answer": "Reinforcement Learning",
+    "explanation": "In reinforcement learning, an agent interacts with an environment and learns a policy that maximizes cumulative reward."
+  },
+  {
+    "id": 18,
+    "question": "What does ReLU stand for in deep learning?",
+    "options": [
+      "Recursive Linear Unit",
+      "Rectified Linear Unit",
+      "Regularized Learning Update",
+      "Reduced Layer Utility"
+    ],
+    "answer": "Rectified Linear Unit",
+    "explanation": "The Rectified Linear Unit outputs max(0, x), passing positive inputs unchanged and setting negative inputs to zero."
+  },
+  {
+    "id": 19,
+    "question": "Why is feature scaling important before training algorithms like k-NN or SVM?",
+    "options": [
+      "It removes all duplicate rows from the dataset",
+      "It prevents features with larger numeric ranges from dominating distance calculations",
+      "It converts text labels into integers automatically",
+      "It guarantees 100% accuracy on the test set"
+    ],
+    "answer": "It prevents features with larger numeric ranges from dominating distance calculations",
+    "explanation": "Distance-based models treat unit differences equally across features, so unscaled large-magnitude features skew similarity."
+  },
+  {
+    "id": 20,
+    "question": "Which plot shows the True Positive Rate against the False Positive Rate across classification thresholds?",
+    "options": [
+      "Learning Curve",
+      "ROC Curve",
+      "Scatter Plot",
+      "Box Plot"
+    ],
+    "answer": "ROC Curve",
+    "explanation": "The Receiver Operating Characteristic (ROC) curve visualizes classifier sensitivity versus false alarm rate as the threshold varies."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which keyword is used to define a function in Python?",
+    "options": [
+      "func",
+      "define",
+      "def",
+      "function"
+    ],
+    "answer": "def",
+    "explanation": "Python uses the def keyword followed by the function name and parentheses to declare a function."
+  },
+  {
+    "id": 2,
+    "question": "Which of the following Python data types is immutable?",
+    "options": [
+      "list",
+      "dict",
+      "set",
+      "tuple"
+    ],
+    "answer": "tuple",
+    "explanation": "Once created, a tuple cannot have its elements added, removed, or reassigned, unlike lists, dictionaries, or sets."
+  },
+  {
+    "id": 3,
+    "question": "What does the expression len(\"Python\") return?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "Error"
+    ],
+    "answer": "6",
+    "explanation": "The string \"Python\" contains six characters, and len() returns the total number of characters."
+  },
+  {
+    "id": 4,
+    "question": "Which operator performs floor division in Python?",
+    "options": [
+      "/",
+      "//",
+      "%",
+      "**"
+    ],
+    "answer": "//",
+    "explanation": "The // operator divides two numbers and rounds the quotient down to the nearest integer."
+  },
+  {
+    "id": 5,
+    "question": "What does the expression [1, 2, 3][-1] evaluate to in Python?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "IndexError"
+    ],
+    "answer": "3",
+    "explanation": "Negative indexing counts from the end of a sequence, so -1 refers to the last element."
+  },
+  {
+    "id": 6,
+    "question": "Which built-in Python function returns the data type of an object?",
+    "options": [
+      "typeof()",
+      "type()",
+      "class()",
+      "dtype()"
+    ],
+    "answer": "type()",
+    "explanation": "Calling type(obj) returns the class/type object associated with that value."
+  },
+  {
+    "id": 7,
+    "question": "Which keyword is used to catch and handle exceptions raised inside a try block?",
+    "options": [
+      "catch",
+      "handle",
+      "except",
+      "error"
+    ],
+    "answer": "except",
+    "explanation": "Python uses try-except blocks where the except clause specifies how to handle matching exceptions."
+  },
+  {
+    "id": 8,
+    "question": "What is the correct syntax to create an empty set in Python?",
+    "options": [
+      "{}",
+      "[]",
+      "set()",
+      "()"
+    ],
+    "answer": "set()",
+    "explanation": "Empty curly braces {} create an empty dictionary in Python, so set() must be used to create an empty set."
+  },
+  {
+    "id": 9,
+    "question": "Which list method adds a single element to the end of a Python list?",
+    "options": [
+      "add()",
+      "push()",
+      "append()",
+      "insert()"
+    ],
+    "answer": "append()",
+    "explanation": "The append() method modifies the list in place by adding its argument as the final item."
+  },
+  {
+    "id": 10,
+    "question": "What does bool([]) evaluate to in Python?",
+    "options": [
+      "True",
+      "False",
+      "None",
+      "TypeError"
+    ],
+    "answer": "False",
+    "explanation": "Empty containers such as an empty list are considered falsy in Python's truth value testing."
+  },
+  {
+    "id": 11,
+    "question": "Which keyword is used to create a small anonymous function in Python?",
+    "options": [
+      "anon",
+      "inline",
+      "lambda",
+      "arrow"
+    ],
+    "answer": "lambda",
+    "explanation": "The lambda keyword defines single-expression anonymous functions inline without a def statement."
+  },
+  {
+    "id": 12,
+    "question": "What does d.get(\"key\", 0) return if \"key\" is not present in dictionary d?",
+    "options": [
+      "KeyError",
+      "None",
+      "0",
+      "False"
+    ],
+    "answer": "0",
+    "explanation": "The dict.get() method returns its second argument as the default value whenever the requested key is missing."
+  },
+  {
+    "id": 13,
+    "question": "Which statement immediately exits the enclosing loop in Python?",
+    "options": [
+      "continue",
+      "pass",
+      "break",
+      "exit"
+    ],
+    "answer": "break",
+    "explanation": "The break statement terminates the innermost for or while loop immediately and continues after the loop."
+  },
+  {
+    "id": 14,
+    "question": "What is the result of 2 ** 3 in Python?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "The ** operator performs exponentiation, raising 2 to the power of 3 to yield 8."
+  },
+  {
+    "id": 15,
+    "question": "Which module in Python's standard library is used to parse and serialize JSON data?",
+    "options": [
+      "pickle",
+      "json",
+      "csv",
+      "marshal"
+    ],
+    "answer": "json",
+    "explanation": "Python's built-in json module provides functions like loads() and dumps() for JSON encoding and decoding."
+  },
+  {
+    "id": 16,
+    "question": "What does list(range(1, 5)) produce in Python?",
+    "options": [
+      "[1, 2, 3, 4, 5]",
+      "[1, 2, 3, 4]",
+      "[0, 1, 2, 3, 4]",
+      "[2, 3, 4, 5]"
+    ],
+    "answer": "[1, 2, 3, 4]",
+    "explanation": "Python's range(start, stop) includes the start value 1 and stops before the exclusive upper bound 5."
+  },
+  {
+    "id": 17,
+    "question": "Which keyword is used inside a Python function to produce values lazily as a generator?",
+    "options": [
+      "return",
+      "yield",
+      "emit",
+      "next"
+    ],
+    "answer": "yield",
+    "explanation": "Using yield pauses function execution, returns a value to the caller, and preserves state for the next iteration."
+  },
+  {
+    "id": 18,
+    "question": "Which character starts a single-line comment in Python?",
+    "options": [
+      "//",
+      "/*",
+      "#",
+      "--"
+    ],
+    "answer": "#",
+    "explanation": "Anything following a # symbol on the same line (outside strings) is ignored by the Python interpreter."
+  },
+  {
+    "id": 19,
+    "question": "Which string method removes leading and trailing whitespace characters?",
+    "options": [
+      "trim()",
+      "clean()",
+      "strip()",
+      "cut()"
+    ],
+    "answer": "strip()",
+    "explanation": "Calling strip() on a string returns a new string with whitespace removed from both the start and end."
+  },
+  {
+    "id": 20,
+    "question": "What does set([1, 2, 2, 3]) return in Python?",
+    "options": [
+      "[1, 2, 3]",
+      "{1, 2, 3}",
+      "{1, 2, 2, 3}",
+      "(1, 2, 3)"
+    ],
+    "answer": "{1, 2, 3}",
+    "explanation": "A Python set stores only unique elements, so duplicate occurrences of 2 are automatically removed."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which Bronze Age civilization in the Indian subcontinent is known for planned cities like Harappa and Mohenjo-daro?",
+    "options": [
+      "Vedic Civilization",
+      "Indus Valley Civilization",
+      "Mauryan Civilization",
+      "Gupta Civilization"
+    ],
+    "answer": "Indus Valley Civilization",
+    "explanation": "The Indus Valley Civilization flourished around 2500 BCE and featured grid-planned urban centers with advanced drainage systems."
+  },
+  {
+    "id": 2,
+    "question": "Who was the founder of the Maurya Empire?",
+    "options": [
+      "Ashoka",
+      "Bindusara",
+      "Chandragupta Maurya",
+      "Samudragupta"
+    ],
+    "answer": "Chandragupta Maurya",
+    "explanation": "Chandragupta Maurya established the Maurya Empire around 321 BCE after overthrowing the Nanda Dynasty."
+  },
+  {
+    "id": 3,
+    "question": "Which Mauryan emperor embraced Buddhism and promoted Dhamma after the Battle of Kalinga?",
+    "options": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Harshavardhana",
+      "Kanishka"
+    ],
+    "answer": "Ashoka",
+    "explanation": "Deeply moved by the bloodshed of the Kalinga War, Ashoka adopted non-violence and spread Buddhist principles through rock and pillar edicts."
+  },
+  {
+    "id": 4,
+    "question": "Who authored the ancient Indian treatise on statecraft and economics known as the Arthashastra?",
+    "options": [
+      "Kalidasa",
+      "Kautilya (Chanakya)",
+      "Megasthenes",
+      "Panini"
+    ],
+    "answer": "Kautilya (Chanakya)",
+    "explanation": "Kautilya, advisor to Chandragupta Maurya, wrote the Arthashastra detailing administration, diplomacy, and economic policy."
+  },
+  {
+    "id": 5,
+    "question": "Which empire's reign is widely regarded as a Golden Age of ancient India for advancements in science, literature, and art?",
+    "options": [
+      "Kushan Empire",
+      "Gupta Empire",
+      "Chola Empire",
+      "Sunga Empire"
+    ],
+    "answer": "Gupta Empire",
+    "explanation": "The Gupta period saw major achievements by figures like Aryabhata and Kalidasa alongside flourishing temple architecture and sculpture."
+  },
+  {
+    "id": 6,
+    "question": "Who was the founder of the Mughal Empire in India?",
+    "options": [
+      "Akbar",
+      "Humayun",
+      "Babur",
+      "Aurangzeb"
+    ],
+    "answer": "Babur",
+    "explanation": "Babur established the Mughal Empire in 1526 after defeating Ibrahim Lodi in northern India."
+  },
+  {
+    "id": 7,
+    "question": "Which battle in 1526 led to the establishment of Mughal rule in India?",
+    "options": [
+      "Battle of Khanwa",
+      "First Battle of Panipat",
+      "Battle of Haldighati",
+      "Battle of Buxar"
+    ],
+    "answer": "First Battle of Panipat",
+    "explanation": "At the First Battle of Panipat in 1526, Babur used artillery effectively to defeat the Delhi Sultanate army of Ibrahim Lodi."
+  },
+  {
+    "id": 8,
+    "question": "Which Mughal emperor commissioned the construction of the Red Fort in Delhi?",
+    "options": [
+      "Akbar",
+      "Jahangir",
+      "Shah Jahan",
+      "Babur"
+    ],
+    "answer": "Shah Jahan",
+    "explanation": "Shah Jahan built the Red Fort (Lal Qila) in the mid-17th century as the palace fort of his new capital, Shahjahanabad."
+  },
+  {
+    "id": 9,
+    "question": "Which Mughal ruler introduced the syncretic religious path called Din-i Ilahi in 1582?",
+    "options": [
+      "Humayun",
+      "Akbar",
+      "Aurangzeb",
+      "Jahangir"
+    ],
+    "answer": "Akbar",
+    "explanation": "Akbar formulated Din-i Ilahi to encourage religious harmony and moral ethics drawing from multiple faiths."
+  },
+  {
+    "id": 10,
+    "question": "Who founded the Maratha Empire in the 17th century?",
+    "options": [
+      "Baji Rao I",
+      "Chhatrapati Shivaji Maharaj",
+      "Mahadaji Shinde",
+      "Sambhaji"
+    ],
+    "answer": "Chhatrapati Shivaji Maharaj",
+    "explanation": "Chhatrapati Shivaji Maharaj carved out an independent Maratha kingdom in western India and was crowned in 1674."
+  },
+  {
+    "id": 11,
+    "question": "Who was the first and only female ruler of the Delhi Sultanate?",
+    "options": [
+      "Nur Jahan",
+      "Razia Sultana",
+      "Chand Bibi",
+      "Rani Durgavati"
+    ],
+    "answer": "Razia Sultana",
+    "explanation": "Razia Sultana ascended the throne of the Delhi Sultanate in 1236 CE as the daughter and chosen successor of Iltutmish."
+  },
+  {
+    "id": 12,
+    "question": "Which battle in 1757 marked the rise of British East India Company political power in Bengal?",
+    "options": [
+      "Battle of Panipat",
+      "Battle of Plassey",
+      "Battle of Wandiwash",
+      "Battle of Seringapatam"
+    ],
+    "answer": "Battle of Plassey",
+    "explanation": "In the Battle of Plassey, Robert Clive's forces defeated Nawab Siraj-ud-Daulah, giving the Company decisive control over Bengal."
+  },
+  {
+    "id": 13,
+    "question": "In which year did the major uprising often called the First War of Indian Independence take place?",
+    "options": [
+      "1757",
+      "1857",
+      "1885",
+      "1905"
+    ],
+    "answer": "1857",
+    "explanation": "The Revolt of 1857 began with sepoys in Meerut and spread across northern and central India against British rule."
+  },
+  {
+    "id": 14,
+    "question": "Who played a leading role in founding the Indian National Congress in 1885?",
+    "options": [
+      "Lord Curzon",
+      "Allan Octavian Hume",
+      "Lord Mountbatten",
+      "Warren Hastings"
+    ],
+    "answer": "Allan Octavian Hume",
+    "explanation": "Retired British civil servant Allan Octavian Hume helped organize the first session of the Indian National Congress in Bombay in 1885."
+  },
+  {
+    "id": 15,
+    "question": "Which movement did Mahatma Gandhi launch in 1930 with the Dandi Salt March?",
+    "options": [
+      "Non-Cooperation Movement",
+      "Swadeshi Movement",
+      "Civil Disobedience Movement",
+      "Khilafat Movement"
+    ],
+    "answer": "Civil Disobedience Movement",
+    "explanation": "Breaking the British salt monopoly at Dandi in April 1930 initiated the nationwide Civil Disobedience Movement."
+  },
+  {
+    "id": 16,
+    "question": "Which Indian freedom fighter gave the famous slogan \"Give me blood, and I shall give you freedom\"?",
+    "options": [
+      "Bhagat Singh",
+      "Subhas Chandra Bose",
+      "Bal Gangadhar Tilak",
+      "Lala Lajpat Rai"
+    ],
+    "answer": "Subhas Chandra Bose",
+    "explanation": "Subhas Chandra Bose delivered this rallying call to members of the Indian National Army in 1944."
+  },
+  {
+    "id": 17,
+    "question": "Who founded the reformist organization Brahmo Samaj in 1828?",
+    "options": [
+      "Swami Vivekananda",
+      "Dayananda Saraswati",
+      "Raja Ram Mohan Roy",
+      "Ishwar Chandra Vidyasagar"
+    ],
+    "answer": "Raja Ram Mohan Roy",
+    "explanation": "Raja Ram Mohan Roy established the Brahmo Samaj in Calcutta to promote monotheism and social reforms such as abolishing sati."
+  },
+  {
+    "id": 18,
+    "question": "In which year did Mahatma Gandhi launch the Quit India Movement?",
+    "options": [
+      "1920",
+      "1930",
+      "1942",
+      "1946"
+    ],
+    "answer": "1942",
+    "explanation": "The Quit India resolution was passed in August 1942 during World War II demanding an immediate end to British rule."
+  },
+  {
+    "id": 19,
+    "question": "Who served as the Chairman of the Drafting Committee of the Constitution of India?",
+    "options": [
+      "Dr. Rajendra Prasad",
+      "Jawaharlal Nehru",
+      "Dr. B. R. Ambedkar",
+      "Sardar Vallabhbhai Patel"
+    ],
+    "answer": "Dr. B. R. Ambedkar",
+    "explanation": "Dr. B. R. Ambedkar led the seven-member Drafting Committee responsible for preparing India's Constitution."
+  },
+  {
+    "id": 20,
+    "question": "On which date did India officially gain independence from British rule?",
+    "options": [
+      "26 January 1947",
+      "15 August 1947",
+      "26 January 1950",
+      "15 August 1948"
+    ],
+    "answer": "15 August 1947",
+    "explanation": "The Indian Independence Act took effect on 15 August 1947, ending British colonial rule in India."
+  }
+]

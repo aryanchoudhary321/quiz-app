@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which principle does a Stack data structure follow?",
+    "options": [
+      "FIFO (First In, First Out)",
+      "LIFO (Last In, First Out)",
+      "Random Access",
+      "Priority Based"
+    ],
+    "answer": "LIFO (Last In, First Out)",
+    "explanation": "A stack inserts and removes elements from the same top end, so the last element pushed is the first one popped."
+  },
+  {
+    "id": 2,
+    "question": "Which principle does a standard Queue data structure follow?",
+    "options": [
+      "LIFO (Last In, First Out)",
+      "FILO (First In, Last Out)",
+      "FIFO (First In, First Out)",
+      "Sorted Order"
+    ],
+    "answer": "FIFO (First In, First Out)",
+    "explanation": "In a queue, elements are added at the rear and removed from the front, preserving their arrival order."
+  },
+  {
+    "id": 3,
+    "question": "What is the time complexity of Binary Search on a sorted array of n elements?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(log n)",
+    "explanation": "Binary search halves the search interval at each comparison step, leading to logarithmic time complexity."
+  },
+  {
+    "id": 4,
+    "question": "What is the time complexity of accessing an element by index in an array?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n^2)"
+    ],
+    "answer": "O(1)",
+    "explanation": "Arrays store elements in contiguous memory, allowing direct address calculation from the base address and index in constant time."
+  },
+  {
+    "id": 5,
+    "question": "What is the worst-case time complexity of Bubble Sort?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(n^2)",
+    "explanation": "In the worst case, such as a reverse-sorted array, Bubble Sort uses nested passes comparing adjacent pairs in quadratic time."
+  },
+  {
+    "id": 6,
+    "question": "What is the average-case time complexity of Merge Sort?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "answer": "O(n log n)",
+    "explanation": "Merge Sort divides the array into log n levels and performs O(n) linear merging work at each level."
+  },
+  {
+    "id": 7,
+    "question": "Which data structure is primarily used by Breadth-First Search (BFS) on a graph?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Binary Search Tree",
+      "Trie"
+    ],
+    "answer": "Queue",
+    "explanation": "BFS uses a queue to visit vertices level by level in the order they are discovered."
+  },
+  {
+    "id": 8,
+    "question": "Which data structure is used internally for recursive function calls and iterative Depth-First Search (DFS)?",
+    "options": [
+      "Queue",
+      "Hash Table",
+      "Stack",
+      "Heap"
+    ],
+    "answer": "Stack",
+    "explanation": "A stack tracks the most recently visited vertices or active function frames so execution can backtrack in LIFO order."
+  },
+  {
+    "id": 9,
+    "question": "Which traversal of a Binary Search Tree (BST) produces node values in sorted ascending order?",
+    "options": [
+      "Preorder",
+      "Postorder",
+      "Inorder",
+      "Level-order"
+    ],
+    "answer": "Inorder",
+    "explanation": "Inorder traversal visits the left subtree, the root, and then the right subtree, which naturally outputs BST keys from smallest to largest."
+  },
+  {
+    "id": 10,
+    "question": "What is the maximum number of children a node can have in a binary tree?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Unlimited"
+    ],
+    "answer": "2",
+    "explanation": "By definition, each node in a binary tree has at most two children, commonly called the left and right child."
+  },
+  {
+    "id": 11,
+    "question": "Which data structure provides O(1) average-case time complexity for key-value lookups?",
+    "options": [
+      "Linked List",
+      "Binary Tree",
+      "Hash Table",
+      "Stack"
+    ],
+    "answer": "Hash Table",
+    "explanation": "A hash table maps keys to array buckets using a hash function, enabling constant-time lookups on average."
+  },
+  {
+    "id": 12,
+    "question": "What is the approximate height of a balanced binary tree containing n nodes?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n^2)"
+    ],
+    "answer": "O(log n)",
+    "explanation": "Because the number of nodes roughly doubles at each depth level in a balanced binary tree, its height grows logarithmically with n."
+  },
+  {
+    "id": 13,
+    "question": "Which sorting algorithm repeatedly selects the smallest element from the unsorted portion and places it at the beginning?",
+    "options": [
+      "Insertion Sort",
+      "Selection Sort",
+      "Quick Sort",
+      "Counting Sort"
+    ],
+    "answer": "Selection Sort",
+    "explanation": "Selection Sort scans the remaining unsorted subarray in each pass to find the minimum element and swaps it into position."
+  },
+  {
+    "id": 14,
+    "question": "In a singly linked list, what is the time complexity of inserting a new node at the head?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(1)",
+    "explanation": "Inserting at the head only requires pointing the new node to the current head and updating the head pointer."
+  },
+  {
+    "id": 15,
+    "question": "Which algorithm finds the shortest path from a single source in a graph with non-negative edge weights?",
+    "options": [
+      "Kruskal's algorithm",
+      "Prim's algorithm",
+      "Dijkstra's algorithm",
+      "Floyd-Warshall algorithm"
+    ],
+    "answer": "Dijkstra's algorithm",
+    "explanation": "Dijkstra's algorithm greedily settles the closest unvisited vertex using a priority queue when all edge weights are non-negative."
+  },
+  {
+    "id": 16,
+    "question": "Which statement correctly describes the Min-Heap property?",
+    "options": [
+      "Every parent node is greater than or equal to its children",
+      "Every parent node is smaller than or equal to its children",
+      "Left children are always smaller than right children",
+      "All leaf nodes store the smallest values"
+    ],
+    "answer": "Every parent node is smaller than or equal to its children",
+    "explanation": "In a min-heap, each parent's key is less than or equal to its children's keys, keeping the global minimum at the root."
+  },
+  {
+    "id": 17,
+    "question": "Which algorithmic technique solves problems by breaking them into overlapping subproblems and storing their results?",
+    "options": [
+      "Greedy Method",
+      "Dynamic Programming",
+      "Backtracking",
+      "Linear Probing"
+    ],
+    "answer": "Dynamic Programming",
+    "explanation": "Dynamic programming avoids recomputing overlapping subproblems by caching results via memoization or bottom-up tabulation."
+  },
+  {
+    "id": 18,
+    "question": "What is the worst-case time complexity of Quick Sort?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)",
+      "O(log n)"
+    ],
+    "answer": "O(n^2)",
+    "explanation": "Quick Sort degrades to quadratic time when pivot choices consistently produce maximally unbalanced partitions."
+  },
+  {
+    "id": 19,
+    "question": "In a circular queue implemented using an array of size N, how is the rear index advanced by one position?",
+    "options": [
+      "rear = rear + 1",
+      "rear = (rear + 1) % N",
+      "rear = (rear - 1) % N",
+      "rear = N % (rear + 1)"
+    ],
+    "answer": "rear = (rear + 1) % N",
+    "explanation": "Using modulo N wraps the rear index back to 0 once it reaches the end of the fixed-size array."
+  },
+  {
+    "id": 20,
+    "question": "Which data structure is best suited for checking whether parentheses in an expression are balanced?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Graph",
+      "Min-Heap"
+    ],
+    "answer": "Stack",
+    "explanation": "A stack pushes opening brackets and pops them to match each closing bracket in the proper innermost-first order."
+  }
+]
